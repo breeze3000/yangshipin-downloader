@@ -4,6 +4,14 @@
 
 当前版本：v1.4
 
+## 下载
+
+不想装 Python、不想自己打包，可直接使用打包好的 Windows 免安装版：
+
+**[下载最新版本（Releases）](https://github.com/breeze3000/yangshipin-downloader/releases/latest)**
+
+解压即用、免安装、不写注册表。注意包内**不含 ffmpeg**：央视频（yangshipin.cn）链接无需 ffmpeg 即可使用；央视网（tv.cctv.com）链接需自行安装 ffmpeg，详见下文「运行环境与依赖」。
+
 ## 功能特性
 
 - **央视频 CDP 抓流**：通过 Chrome DevTools Protocol 驱动本机 Edge / Chrome（无头模式），自动点开页面「选集」、逐集切换并捕获播放器真实 mp4 直链，不依赖任何私有 API。
