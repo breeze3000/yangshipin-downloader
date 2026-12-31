@@ -1,0 +1,15 @@
+# 央视频 / 央视网下载器 第三方依赖
+# 安装：pip install -r requirements.txt
+
+# 唯一必需的第三方依赖：与浏览器 DevTools 协议（CDP）通信，用于抓取央视频播放直链
+websocket-client>=1.6.0
+
+# 说明：
+# 1) 图形界面使用 Python 标准库 tkinter，属于标准库，无需在此安装
+#    （个别 Linux 发行版需安装系统包，例如 Debian/Ubuntu: apt install python3-tk）。
+# 2) ffmpeg / ffprobe 为可选外部依赖，不是 Python 包，无法通过 pip 安装。
+#    仅央视网（tv.cctv.com）链接的 HLS(m3u8) 合并与分辨率探测需要它们；
+#    央视频（yangshipin.cn）链接不需要 ffmpeg。
+#    用法二选一：
+#      - 从 https://ffmpeg.org/ 下载安装并把 ffmpeg / ffprobe 加入系统 PATH；
+#      - 或把 ffmpeg.exe / ffprobe.exe 放到程序同目录的 bin\ 文件夹里（绿色便携用法）。
